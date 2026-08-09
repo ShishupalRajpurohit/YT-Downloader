@@ -1,0 +1,10 @@
+# Python dependencies for Local YouTube Downloader
+#
+# Recommended: Python 3.12.x
+# tkinter is part of the standard Python installation and is NOT installed via pip.
+#
+# yt-dlp[default] includes the yt-dlp EJS companion package needed for modern
+# YouTube JavaScript challenge solving.
+yt-dlp[default]>=2026.01.01
+customtkinter>=5.2.2
+ffmpeg-downloader>=0.5.2
